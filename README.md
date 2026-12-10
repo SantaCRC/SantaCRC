@@ -49,7 +49,7 @@
 
 Current temperature: **6.86°C**
 
-Weather description: **Few clouds**
+Weather description: **Clear sky**
 
 </div>
 
