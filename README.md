@@ -47,7 +47,7 @@
 
 ## Weather in Ferrol
 
-Current temperature: **13.21°C**
+Current temperature: **9.94°C**
 
 Weather description: **Overcast clouds**
 
